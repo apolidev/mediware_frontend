@@ -1,0 +1,15 @@
+export const cssVars = {
+  "--bg-base": "#080E1A",
+  "--bg-card": "rgba(255,255,255,0.04)",
+  "--bg-card-hover": "rgba(255,255,255,0.07)",
+  "--accent": "#00D4FF",
+  "--accent-dim": "rgba(0,212,255,0.15)",
+  "--accent-glow": "rgba(0,212,255,0.25)",
+  "--text-primary": "#F0F4FF",
+  "--text-secondary": "rgba(255, 255, 255, 0.95)",
+  "--border": "rgba(255,255,255,0.08)",
+  "--border-accent": "rgba(0,212,255,0.35)",
+  "--success": "#00E5A0",
+  "--warning": "#FFB547",
+  "--danger": "#FF5C7A",
+};
